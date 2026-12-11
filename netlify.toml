@@ -35,6 +35,11 @@
   force = true
 
 [[redirects]]
+  from = "/resztki-po-swietach"
+  to = "/resztki-po-swietach.html"
+  status = 200
+
+[[redirects]]
   from = "/organizacja-kuchni"
   to = "/organizacja-kuchni.html"
   status = 200
