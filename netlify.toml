@@ -35,6 +35,16 @@
   force = true
 
 [[redirects]]
+  from = "/warsztaty-kulinarne-w-domu"
+  to = "/warsztaty-kulinarne-w-domu.html"
+  status = 200
+
+[[redirects]]
+  from = "/warsztaty-thermomix"
+  to = "/warsztaty-thermomix.html"
+  status = 200
+
+[[redirects]]
   from = "/resztki-po-swietach"
   to = "/resztki-po-swietach.html"
   status = 200
