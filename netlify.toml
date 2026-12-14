@@ -45,6 +45,26 @@
   status = 200
 
 [[redirects]]
+  from = "/warsztaty-kulinarne-dla-par"
+  to = "/warsztaty-kulinarne-dla-par.html"
+  status = 200
+
+[[redirects]]
+  from = "/warsztaty-kulinarne-katowice"
+  to = "/warsztaty-kulinarne-katowice.html"
+  status = 200
+
+[[redirects]]
+  from = "/warsztaty-kulinarne-krakow"
+  to = "/warsztaty-kulinarne-krakow.html"
+  status = 200
+
+[[redirects]]
+  from = "/thermomix-dla-poczatkujacych"
+  to = "/thermomix-dla-poczatkujacych.html"
+  status = 200
+
+[[redirects]]
   from = "/warsztaty-thermomix"
   to = "/warsztaty-thermomix.html"
   status = 200
