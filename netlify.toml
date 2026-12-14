@@ -29,6 +29,12 @@
     Cache-Control = "public, max-age=31536000, immutable"
 
 [[redirects]]
+  from = "https://kulinaria-agatki.netlify.app/*"
+  to = "https://misjanatalerzu.pl/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "https://www.misjanatalerzu.pl/*"
   to = "https://misjanatalerzu.pl/:splat"
   status = 301
