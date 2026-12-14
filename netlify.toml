@@ -40,6 +40,11 @@
   status = 200
 
 [[redirects]]
+  from = "/warsztaty-kulinarne-dla-dzieci"
+  to = "/warsztaty-kulinarne-dla-dzieci.html"
+  status = 200
+
+[[redirects]]
   from = "/warsztaty-thermomix"
   to = "/warsztaty-thermomix.html"
   status = 200
