@@ -56,6 +56,11 @@
   status = 200
 
 [[redirects]]
+  from = "/warsztaty-kulinarne-tychy"
+  to = "/warsztaty-kulinarne-tychy.html"
+  status = 200
+
+[[redirects]]
   from = "/warsztaty-kulinarne-katowice"
   to = "/warsztaty-kulinarne-katowice.html"
   status = 200
